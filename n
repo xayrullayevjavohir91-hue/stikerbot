@@ -1,0 +1,13 @@
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCk3WK2B8gXgnn6j3CLzh+WGWJJkQn8Spi2Lci9YB3G6QAAAKDSMKlD0jCp
+QwAAAAtzc2gtZWQyNTUxOQAAACCk3WK2B8gXgnn6j3CLzh+WGWJJkQn8Spi2Lci9YB3G6Q
+AAAEA0pJwkTIXPNS51qXyIMB9+fXWtchWWqiQpod3LqcTJWqTdYrYHyBeCefqPcIvOH5YZ
+YkmRCfxKmLYtyL1gHcbpAAAAHXVzZXJATWFjQm9vay1Qcm8tdXNlci00LmxvY2Fs
+-----END OPENSSH PRIVATE KEY-----
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/xayrullayevjavohir91-hue/stikerbot.git
+git push -u origin main
